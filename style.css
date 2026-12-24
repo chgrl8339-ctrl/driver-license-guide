@@ -26,7 +26,9 @@ p{margin:0 0 10px}
 .lead{font-size:15.5px;color:#334155;margin:0 0 12px}
 .cards{display:grid;grid-template-columns:1fr;gap:12px;margin-top:4px}
 .box{border-radius:12px;padding:14px 15px;border:1.5px solid}
-.box h3{margin:0 0 6px;font-size:16px}
+.box h3{margin:0 0 6px;font-size:16px;display:flex;align-items:flex-start;gap:8px}
+.box h3 .bico{flex:0 0 auto;display:inline-flex;margin-top:1px}
+.box h3 .bico svg{display:block;width:20px;height:20px}
 .box p{margin:0;font-size:15px;color:#1e293b}
 .b-ok{background:#f0fdf4;border-color:#86efac}.b-ok h3{color:#15803d}
 .b-no{background:#fef2f2;border-color:#fca5a5}.b-no h3{color:#b91c1c}
@@ -103,7 +105,7 @@ p{margin:0 0 10px}
 .case .ch{font-size:15.5px;font-weight:800;color:#0b132b;flex:1 1 auto;min-width:0;line-height:1.4}
 .case .cpill{display:inline-block;border-radius:999px;padding:2px 9px;font-size:11.5px;font-weight:900;white-space:nowrap}
 .case p{margin:0;font-size:14.5px;color:#334155}
-.case .cnote{display:block;margin-top:6px;font-size:13px;font-weight:800;color:#1d4ed8}
+.case .cnote{display:block;margin-top:7px;font-size:13px;font-weight:800;color:#1d4ed8;line-height:1.7}
 .case-1 .cpill{background:#fef9c3;color:#854d0e}.case-1 .cnote{color:#854d0e}
 .case-2 .cpill{background:#dcfce7;color:#166534}.case-2 .cnote{color:#166534}
 .case-3 .cpill{background:#dbeafe;color:#1e3a8a}.case-3 .cnote{color:#1e3a8a}
@@ -124,21 +126,17 @@ p{margin:0 0 10px}
 
 /* links CTA */
 .links{display:grid;grid-template-columns:1fr;gap:10px;margin:6px 0 10px}
-.cta{display:flex;align-items:center;gap:12px;background:#0b132b;border:2px solid #facc15;border-radius:14px;padding:12px 14px;color:#fff;text-decoration:none;transition:.16s}
+.cta{display:flex;align-items:center;gap:12px;background:#0b132b;border:2px solid #facc15;border-radius:14px;padding:12px 14px;color:#fff;text-decoration:none;transition:.16s;word-break:normal;overflow-wrap:break-word}
+.cta *{word-break:normal;overflow-wrap:break-word}
 .cta:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(11,19,43,.25)}
 .cta .ci{flex:0 0 40px;width:40px;height:40px;border-radius:10px;background:#facc15;color:#0b132b;font-weight:900;font-size:18px;display:flex;align-items:center;justify-content:center}
+.cta .ci svg{display:block;width:22px;height:22px}
 .cta .cb{min-width:0;flex:1 1 auto}
 .cta .cl{display:block;font-size:13px;color:#cbd5e1;font-weight:700;line-height:1.3}
-.cta .cu{display:block;font-size:15.5px;font-weight:900;color:#facc15;overflow-wrap:anywhere;line-height:1.35}
+.cta .cu{display:block;font-size:clamp(11.5px,3.6vw,15.5px);font-weight:900;color:#facc15;line-height:1.35;white-space:nowrap;letter-spacing:-.1px}
 .cta .cd{display:block;font-size:12.5px;color:#94a3b8;margin-top:2px}
+.cta .ctap{display:inline-block;margin-top:8px;background:rgba(250,204,21,.14);border:1px solid rgba(250,204,21,.55);color:#fde047;border-radius:999px;padding:2px 10px 3px;font-size:11.5px;font-weight:800;line-height:1.45;white-space:nowrap}
 .cta .ca{flex:0 0 auto;font-size:20px;color:#facc15;font-weight:900}
-.contacts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:6px 0 0}
-.contact{background:#f8fafc;border:1.5px solid #cbd5e1;border-radius:12px;padding:11px 13px}
-.contact .num{font-size:22px;font-weight:900;color:#0b132b;line-height:1.2}
-.contact .org{font-size:14px;font-weight:800;color:#1d4ed8;margin-top:2px}
-.contact .ds{font-size:12.5px;color:#475569;margin-top:2px;line-height:1.4}
-.contacts-foot{font-size:12px;color:#64748b;margin:8px 0 0}
-@media(max-width:560px){.contacts{grid-template-columns:1fr}}
 
 /* Tab 1: vehicle class cards (full-width, left-aligned, one item per row) */
 .vcards{display:grid;grid-template-columns:1fr;gap:12px;margin:8px 0 16px}
