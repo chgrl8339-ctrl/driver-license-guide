@@ -140,6 +140,29 @@ p{margin:0 0 10px}
 .contacts-foot{font-size:12px;color:#64748b;margin:8px 0 0}
 @media(max-width:560px){.contacts{grid-template-columns:1fr}}
 
+/* Tab 1: vehicle class cards (full-width, left-aligned, one item per row) */
+.vcards{display:grid;grid-template-columns:1fr;gap:12px;margin:8px 0 16px}
+@media(min-width:760px){.vcards{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}}
+.vcard{background:#fff;border:1.5px solid #cbd5e1;border-radius:14px;overflow:hidden;min-width:0;box-shadow:0 1px 3px rgba(15,23,42,.06)}
+.vhead{display:flex;align-items:center;gap:9px;background:linear-gradient(135deg,#162447,#1f4068);color:#fff;padding:11px 15px;font-size:16px;font-weight:900;line-height:1.35;letter-spacing:.1px;text-align:start;overflow-wrap:anywhere}
+.vhead::before{content:"";flex:0 0 9px;width:9px;height:9px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 3px rgba(250,204,21,.24)}
+.vlist{list-style:none;margin:0;padding:6px 15px 8px}
+.vlist li{position:relative;padding:10px 0 10px 21px;font-size:15px;line-height:1.62;color:#0f172a;text-align:start;border-bottom:1px dashed #e2e8f0;overflow-wrap:anywhere}
+.vlist li:last-child{border-bottom:0}
+.vlist li::before{content:"";position:absolute;left:2px;top:18px;width:9px;height:9px;border-radius:50%;background:#0d9488;box-shadow:0 0 0 3px rgba(13,148,136,.16)}
+.vfoot{background:#f0fdfa;border-top:1px solid #99f6e4;padding:9px 15px 10px 15px;font-size:13.5px;line-height:1.55;color:#115e59;font-weight:700;text-align:start}
+.vfoot::before{content:"\21B3";display:inline-block;margin-inline-end:6px;color:#0d9488;font-weight:900}
+/* Tab 1: age & basic requirement rows */
+.alist{display:grid;grid-template-columns:1fr;gap:10px;margin:8px 0 14px}
+.arow{background:#fff;border:1.5px solid #cbd5e1;border-radius:14px;padding:12px 15px;box-shadow:0 1px 3px rgba(15,23,42,.05);min-width:0}
+.atop{display:flex;align-items:center;justify-content:space-between;gap:8px 12px;flex-wrap:wrap}
+.acls{flex:1 1 170px;min-width:0;font-size:15.5px;font-weight:900;color:#0b132b;line-height:1.45;text-align:start;overflow-wrap:anywhere}
+.apill{flex:0 0 auto;display:inline-block;border-radius:999px;padding:5px 14px;font-size:14.5px;font-weight:900;line-height:1.3;border:1.5px solid;max-width:100%;text-align:center}
+.apill.p16{background:#dcfce7;color:#14532d;border-color:#86efac}
+.apill.p18{background:#dbeafe;color:#1e3a8a;border-color:#93c5fd}
+.apill.p19{background:#fef9c3;color:#854d0e;border-color:#facc15}
+.areq{margin-top:9px;padding-top:9px;border-top:1px dashed #e2e8f0;font-size:14px;line-height:1.58;color:#334155;text-align:start}
+
 /* tables */
 .tbl-wrap{margin:6px 0 12px;max-width:100%}
 table.tbl{width:100%;border-collapse:separate;border-spacing:0;font-size:13.5px;border:1.5px solid #cbd5e1;border-radius:12px;overflow:hidden}
